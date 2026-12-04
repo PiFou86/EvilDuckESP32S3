@@ -1,6 +1,6 @@
 #include "script_library.h"
 #include "storage.h"
-#include "spiffs.h"
+#include "spiffsl.h"
 #include <SPIFFS.h>
 
 struct ExampleScript {

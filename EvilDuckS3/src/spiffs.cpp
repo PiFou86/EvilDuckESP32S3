@@ -1,4 +1,4 @@
-#include "spiffs.h"
+#include "spiffsl.h"
 #include "debug.h"
 #include <SPIFFS.h>
 
